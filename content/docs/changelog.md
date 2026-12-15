@@ -7,7 +7,8 @@ weight: 120
 ## 0.2 (preview)
 
 - Sharing is now **post-quantum hybrid**: the key of a shared folder is sealed with X25519 *and* ML-KEM-768, so recorded shares stay safe against a future quantum computer. Existing accounts upgrade automatically the next time a device unlocks the vault, and all earlier shares keep working. See [Encryption](/docs/encryption/#sharing).
-- The macOS and iOS apps need to be rebuilt with the new core before they send or receive hybrid shares.
+- **Downloads:** a signed and notarized disk image for the Mac app (Apple silicon) and tarballs for Linux (x86_64 and arm64) are now on GitHub. See [Install](/install/#2-install-the-apps).
+- The iOS, Android and Windows apps still have to be built from source, and need a rebuild with the new core before they send or receive hybrid shares.
 
 ## 0.1.3 (public preview)
 

@@ -75,11 +75,13 @@ Syncloom speaks OpenID Connect. Register `https://your-domain/api/v1/auth/oidc/c
 
 ## 2. Install the apps
 
-There are no pre-built downloads yet, so the apps are built from source. Every app signs in with your username, password and a second factor, then unlocks your vault locally.
+The Mac app and the Linux client have downloads on GitHub. The other apps are built from source for now. Every app signs in with your username, password and a second factor, then unlocks your vault locally.
 
 {{< tabs >}}
 {{< tab name="macOS" >}}
-Build the app with Xcode and XcodeGen. Files appear in the Finder sidebar and download on demand.
+Download the [Syncloom 0.2.0 disk image](https://github.com/Syncloom/syncloom-macos/releases/latest), open it and drag Syncloom to Applications. It is signed with a Developer ID and notarized by Apple, runs on Apple silicon with macOS 14 or later, and has not been tested on Intel Macs. Files appear in the Finder sidebar and download on demand.
+
+To build it yourself, use Xcode and XcodeGen:
 
 ```bash
 git clone https://github.com/Syncloom/syncloom-apple.git
@@ -91,16 +93,29 @@ cd syncloom-macos && xcodegen && open Syncloom.xcodeproj
 Build the app with Xcode from `syncloom-ios` (same steps as for macOS). Your encrypted files show up in the Files app next to iCloud Drive. It has not been tested on a real device yet.
 {{< /tab >}}
 {{< tab name="Linux" >}}
-The Linux client is a GTK4 app and a command-line client for servers. There are no packages yet, so build from source:
+The Linux client is a GTK4 app (`syncloom-gtk`) and a command-line client for servers (`syncloom`). Download the tarball for your CPU from the [latest release](https://github.com/Syncloom/syncloom-linux/releases/latest), `x86_64` for most PCs or `aarch64` for ARM. It needs GTK 4.12 and libadwaita 1.5 or newer (Ubuntu 24.04, Fedora 40, Debian 13 and later). Each file has a `.sha256` next to it. There are no distribution packages yet.
+
+```bash
+curl -LO https://github.com/Syncloom/syncloom-linux/releases/download/v0.2.0/syncloom-linux-0.2.0-x86_64.tar.gz
+tar xzf syncloom-linux-0.2.0-x86_64.tar.gz
+sudo install syncloom-linux-0.2.0-x86_64/bin/* /usr/local/bin/
+```
+
+Or build the command-line client from source:
 
 ```bash
 cargo install --git https://github.com/Syncloom/syncloom-linux syncloom
+```
+
+Then sign in and start syncing:
+
+```bash
 syncloom login https://your-domain you
 syncloom daemon          # keeps ~/Syncloom in sync
 ```
 {{< /tab >}}
 {{< tab name="Windows" >}}
-The Windows client (C# and WinUI 3) is in the repository `syncloom-windows`. It has been built and run on Windows 11 on ARM64; the x64 build has not been tried. There are no downloads yet, so build it from source with Rust, the .NET SDK and Visual Studio with the C++ tools (on ARM64 also clang); the README of the repository has the steps. Files are synced into a folder that Explorer knows as a sync root, but they are not yet on-demand placeholders.
+The Windows client (C# and WinUI 3) is in the repository `syncloom-windows`. It has been built and run on Windows 11 on ARM64; the x64 build has not been tried. There is no download yet, so build it from source with Rust, the .NET SDK and Visual Studio with the C++ tools (on ARM64 also clang); the README of the repository has the steps. Files are synced into a folder that Explorer knows as a sync root, but they are not yet on-demand placeholders.
 {{< /tab >}}
 {{< tab name="Android" >}}
 Build the app from `syncloom-android` with Android Studio or `./gradlew assembleDebug`. It registers as a document provider, so your files appear in the system file picker. It has not been tested on a real device yet.
