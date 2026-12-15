@@ -44,7 +44,7 @@ The list of chunks, the file size and a BLAKE3 hash of the plaintext live in a *
 
 ## Sharing
 
-Sharing with a user seals the node's key to the recipient's X25519 public key (an ephemeral key exchange followed by HKDF-SHA256 and the AEAD). The server stores the sealed key. Everything below the shared node is reachable through the key chain, so one sealed key shares a whole folder.
+Sharing with a user seals the node's key to the recipient's public keys. The seal is **hybrid post-quantum**: an ephemeral X25519 exchange *and* an ML-KEM-768 (FIPS 203) encapsulation are combined through HKDF-SHA256, then the AEAD is applied. An attacker has to break both X25519 and ML-KEM to read a share, so recorded shares stay safe against a future quantum computer. The ML-KEM key pair is derived from your master key (not from the X25519 key, which a quantum computer could recover), so nothing extra is stored or synced, and only the public encapsulation key is published. Accounts created before this existed publish their ML-KEM key the next time any device unlocks the vault; until then they receive classic X25519 shares, and older shares keep opening. The server stores the sealed key. Everything below the shared node is reachable through the key chain, so one sealed key shares a whole folder.
 
 A **public link** generates a random link key and stores the node key encrypted with it on the server. The link key appears only in the URL fragment (`#k=…`), which browsers never send to servers.
 
