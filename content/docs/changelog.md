@@ -4,6 +4,11 @@ subtitle: "What changed in each release."
 group: "Reference"
 weight: 120
 ---
+## 0.2 (preview)
+
+- Sharing is now **post-quantum hybrid**: the key of a shared folder is sealed with X25519 *and* ML-KEM-768, so recorded shares stay safe against a future quantum computer. Existing accounts upgrade automatically the next time a device unlocks the vault, and all earlier shares keep working. See [Encryption](/docs/encryption/#sharing).
+- The macOS and iOS apps need to be rebuilt with the new core before they send or receive hybrid shares.
+
 ## 0.1.3 (public preview)
 
 - Docker images and Compose bundle: choose the published ports with `SYNCLOOM_HTTP_PORT`, `SYNCLOOM_HTTPS_PORT` and `SYNCLOOM_HTTP_BIND`; Compose pulls the images from Docker Hub; the encrypted files live in the `./files` folder
@@ -27,7 +32,7 @@ weight: 120
 
 ### Known limits
 
-- The Windows client has not been built or tested yet.
+- The Windows client had not been built or tested yet at this release. It has since been tested on Windows 11 on ARM64 (see 0.1.3).
 - The iOS Files extension and the Android app have not been tested on real devices.
 - Security keys in the native apps work on macOS only so far. Other platforms use authenticator apps and recovery codes.
 - Linux on-demand files (FUSE) and Windows Files On-Demand hydration are not implemented.
