@@ -257,9 +257,11 @@ section { position: relative; }
 
 /* download buttons on the install page */
 .dl-row { display: flex; flex-wrap: wrap; gap: 14px; margin: 18px 0 8px; }
-.btn.dl { gap: 14px; padding: 14px 26px 14px 20px; text-align: left; white-space: normal; }
-.btn.dl .dl-txt { display: flex; flex-direction: column; gap: 2px; line-height: 1.25; }
-.btn.dl .dl-txt b { font-size: 17px; font-weight: 700; }
-.btn.dl .dl-txt small { font-size: 13px; font-weight: 500; opacity: .85; }
-.btn.dl .dl-arrow { font-size: 22px; font-weight: 700; margin-left: 6px; }
+.btn.dlbtn { gap: 14px; padding: 14px 26px 14px 20px; text-align: left; white-space: normal; }
+.btn.dlbtn .dl-txt { display: flex; flex-direction: column; gap: 2px; line-height: 1.25; }
+.btn.dlbtn .dl-txt b { font-size: 17px; font-weight: 700; }
+.btn.dlbtn .dl-txt small { font-size: 13px; font-weight: 500; color: #fff; opacity: .92; }
+.btn.dlbtn .dl-txt b { color: #fff; }
+.btn.dlbtn .dl-ico { display: inline-flex; flex: none; }
+.btn.dlbtn .dl-arrow { font-size: 22px; font-weight: 700; margin-left: 6px; }
 .dl-meta { font-size: 14px; color: var(--muted, inherit); margin: 4px 0 18px; }

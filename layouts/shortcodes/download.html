@@ -5,4 +5,4 @@
   "linux-x86_64" (dict "href" (print $lx "x86_64.tar.gz") "icon" "linux" "label" "Download for Linux (x86_64)" "sub" (printf "Tarball (.tar.gz) · version %s · most PCs" $p.linuxVersion))
   "linux-aarch64" (dict "href" (print $lx "aarch64.tar.gz") "icon" "linux" "label" "Download for Linux (ARM)" "sub" (printf "Tarball (.tar.gz) · version %s · aarch64" $p.linuxVersion)) -}}
 {{- $e := index $d (.Get 0) -}}
-<a class="btn primary big dl" href="{{ $e.href }}"><span class="dl-ico">{{ partial "icon.html" (dict "name" $e.icon "size" 26) }}</span><span class="dl-txt"><b>{{ $e.label }}</b><small>{{ $e.sub }}</small></span><span class="dl-arrow" aria-hidden="true">↓</span></a>
+<a class="btn primary big dlbtn" href="{{ $e.href }}"><span class="dl-ico">{{ partial "icon.html" (dict "name" $e.icon "size" 26) }}</span><span class="dl-txt"><b>{{ $e.label }}</b><small>{{ $e.sub }}</small></span><span class="dl-arrow" aria-hidden="true">↓</span></a>
