@@ -79,7 +79,9 @@ The Mac app and the Linux client have downloads on GitHub. The other apps are bu
 
 {{< tabs >}}
 {{< tab name="macOS" >}}
-Download the [Syncloom 0.3.0 disk image](https://github.com/Syncloom/syncloom-macos/releases/latest), open it and drag Syncloom to Applications. It is signed with a Developer ID and notarized by Apple, runs on Apple silicon with macOS 14 or later, and has not been tested on Intel Macs. Files appear in the Finder sidebar and download on demand. From 0.3.0 on, the app updates itself: it checks once a day, and "Check for Updates…" in the menu bar menu does it on request.
+<div class="dl-row">{{< download "mac" >}}</div>
+
+Open the disk image and drag Syncloom to Applications. The app is signed with a Developer ID and notarized by Apple, runs on Apple silicon with macOS 14 or later, and has not been tested on Intel Macs. Files appear in the Finder sidebar and download on demand. From 0.3.0 on, the app updates itself: it checks once a day, and "Check for Updates…" in the menu bar menu does it on request.
 
 To build it yourself, use Xcode and XcodeGen:
 
@@ -93,6 +95,8 @@ cd syncloom-macos && xcodegen && open Syncloom.xcodeproj
 Build the app with Xcode from `syncloom-ios` (same steps as for macOS). Your encrypted files show up in the Files app next to iCloud Drive. It has not been tested on a real device yet.
 {{< /tab >}}
 {{< tab name="Linux" >}}
+<div class="dl-row">{{< download "linux-x86_64" >}}{{< download "linux-aarch64" >}}</div>
+
 The Linux client is a GTK4 app (`syncloom-gtk`) and a command-line client for servers (`syncloom`). Download the tarball for your CPU from the [latest release](https://github.com/Syncloom/syncloom-linux/releases/latest), `x86_64` for most PCs or `aarch64` for ARM. It needs GTK 4.12 and libadwaita 1.5 or newer (Ubuntu 24.04, Fedora 40, Debian 13 and later). Each file has a `.sha256` next to it. There are no distribution packages yet.
 
 ```bash
