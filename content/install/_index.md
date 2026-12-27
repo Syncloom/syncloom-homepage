@@ -79,7 +79,7 @@ The Mac app and the Linux client have downloads on GitHub. The other apps are bu
 
 {{< tabs >}}
 {{< tab name="macOS" >}}
-Download the [Syncloom 0.2.0 disk image](https://github.com/Syncloom/syncloom-macos/releases/latest), open it and drag Syncloom to Applications. It is signed with a Developer ID and notarized by Apple, runs on Apple silicon with macOS 14 or later, and has not been tested on Intel Macs. Files appear in the Finder sidebar and download on demand.
+Download the [Syncloom 0.3.0 disk image](https://github.com/Syncloom/syncloom-macos/releases/latest), open it and drag Syncloom to Applications. It is signed with a Developer ID and notarized by Apple, runs on Apple silicon with macOS 14 or later, and has not been tested on Intel Macs. Files appear in the Finder sidebar and download on demand. From 0.3.0 on, the app updates itself: it checks once a day, and "Check for Updates…" in the menu bar menu does it on request.
 
 To build it yourself, use Xcode and XcodeGen:
 

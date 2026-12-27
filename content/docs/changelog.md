@@ -4,6 +4,10 @@ subtitle: "What changed in each release."
 group: "Reference"
 weight: 120
 ---
+## 0.3 (preview)
+
+- **Mac app: automatic updates.** The app checks for new versions once a day and installs them after you confirm. "Check for Updates…" is in the menu bar menu. Updates are signed with a separate key and checked before they are installed. Version 0.2 has no updater, so install 0.3 once by hand.
+
 ## 0.2 (preview)
 
 - Sharing is now **post-quantum hybrid**: the key of a shared folder is sealed with X25519 *and* ML-KEM-768, so recorded shares stay safe against a future quantum computer. Existing accounts upgrade automatically the next time a device unlocks the vault, and all earlier shares keep working. See [Encryption](/docs/encryption/#sharing).
