@@ -40,6 +40,8 @@ All ciphertexts use **XChaCha20-Poly1305** with a fresh random 192-bit nonce. As
 
 Files are split with **FastCDC** (64 KiB minimum, 256 KiB average, 1 MiB maximum), so inserting bytes near the start of a file only changes nearby chunks. Each chunk is encrypted and stored under the **BLAKE3 hash of its ciphertext**. The server verifies uploads against that hash and de-duplicates identical ciphertexts.
 
+The nonce of a content chunk is derived from the file's key and the chunk itself, so encrypting the same data of the same file again gives the same ciphertext. That lets an interrupted upload continue where it stopped. It also means the server can tell which chunks of a file stayed the same between two of its versions (not what they contain).
+
 The list of chunks, the file size and a BLAKE3 hash of the plaintext live in a *manifest* that is itself encrypted. Clients verify the plaintext hash after every download.
 
 ## Sharing

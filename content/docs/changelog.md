@@ -4,6 +4,16 @@ subtitle: "What changed in each release."
 group: "Reference"
 weight: 120
 ---
+## 0.4 (preview)
+
+Server, web app and Linux client. The Mac download stays at 0.3.
+
+- **Passkeys** work for the second sign-in step, besides hardware security keys and authenticator apps.
+- **Public links** show download progress and time left, and large files download faster.
+- An interrupted upload continues instead of creating a second file.
+- File names are unique within a folder, so every client shows the same names.
+- On phones, one tap opens a folder; rename and move are in the menu.
+
 ## 0.3 (preview)
 
 - **Mac app: automatic updates.** The app checks for new versions once a day and installs them after you confirm. "Check for Updates…" is in the menu bar menu. Updates are signed with a separate key and checked before they are installed. Version 0.2 has no updater, so install 0.3 once by hand.
