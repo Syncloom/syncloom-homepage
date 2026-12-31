@@ -6,13 +6,14 @@ weight: 120
 ---
 ## 0.4 (preview)
 
-Server, web app and Linux client. The Mac download stays at 0.3.
+Server, web app, Linux client and Mac app.
 
 - **Passkeys** work for the second sign-in step, besides hardware security keys and authenticator apps.
 - **Public links** show download progress and time left, and large files download faster.
 - An interrupted upload continues instead of creating a second file.
 - File names are unique within a folder, so every client shows the same names.
 - On phones, one tap opens a folder; rename and move are in the menu.
+- Mac app: Finder shows upload and download progress, items that were missing in Finder appear, and "Move to Trash" works.
 
 ## 0.3 (preview)
 
