@@ -4,6 +4,14 @@ subtitle: "What changed in each release."
 group: "Reference"
 weight: 120
 ---
+## 0.6 (preview)
+
+Server, web app, Linux client and Mac app.
+
+- **Shared with me in Finder:** a purple-tagged folder lists what others shared with you, in one folder per person. Read-only shares stay read-only. The person folders need server 0.6.
+- An item moved out of a shared folder now disappears for the people it was shared with.
+- A newly shared folder can be opened without restarting the app.
+
 ## 0.5 (preview)
 
 Server, web app, Linux client and Mac app.

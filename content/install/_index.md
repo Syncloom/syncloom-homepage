@@ -100,9 +100,9 @@ Build the app with Xcode from `syncloom-ios` (same steps as for macOS). Your enc
 The Linux client is a GTK4 app (`syncloom-gtk`) and a command-line client for servers (`syncloom`). Download the tarball for your CPU from the [latest release](https://github.com/Syncloom/syncloom-linux/releases/latest), `x86_64` for most PCs or `aarch64` for ARM. It needs GTK 4.12 and libadwaita 1.5 or newer (Ubuntu 24.04, Fedora 40, Debian 13 and later). Each file has a `.sha256` next to it. There are no distribution packages yet.
 
 ```bash
-curl -LO https://github.com/Syncloom/syncloom-linux/releases/download/v0.5.0/syncloom-linux-0.5.0-x86_64.tar.gz
-tar xzf syncloom-linux-0.5.0-x86_64.tar.gz
-sudo install syncloom-linux-0.5.0-x86_64/bin/* /usr/local/bin/
+curl -LO https://github.com/Syncloom/syncloom-linux/releases/download/v0.6.0/syncloom-linux-0.6.0-x86_64.tar.gz
+tar xzf syncloom-linux-0.6.0-x86_64.tar.gz
+sudo install syncloom-linux-0.6.0-x86_64/bin/* /usr/local/bin/
 ```
 
 Or build the command-line client from source:
