@@ -15,6 +15,7 @@ Server, web app, Linux client and Mac app.
 - On phones, one tap opens a folder; rename and move are in the menu.
 - Mac app: Finder shows upload and download progress, items that were missing in Finder appear, and "Move to Trash" works.
 - **0.4.1** (Mac app and Linux client): uploads are much faster, because several pieces are sent at once.
+- **0.4.2** (server, web app, Linux client and Mac app): the Trash page opens quickly, emptying the Trash in Finder really deletes, and nothing new can be uploaded into a trashed folder.
 
 ## 0.3 (preview)
 
