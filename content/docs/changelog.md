@@ -14,6 +14,7 @@ Server, web app, Linux client and Mac app.
 - File names are unique within a folder, so every client shows the same names.
 - On phones, one tap opens a folder; rename and move are in the menu.
 - Mac app: Finder shows upload and download progress, items that were missing in Finder appear, and "Move to Trash" works.
+- **0.4.1** (Mac app and Linux client): uploads are much faster, because several pieces are sent at once.
 
 ## 0.3 (preview)
 

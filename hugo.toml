@@ -9,8 +9,8 @@ disableKinds = ["taxonomy", "term"]
   tagline = "Your files, woven together. Private by design."
   description = "Syncloom is self-hosted, end-to-end encrypted file sync and key/value storage with native apps for Mac, iPhone, Linux, Windows and Android."
   version = "0.4"
-  macosVersion = "0.4.0"
-  linuxVersion = "0.4.0"
+  macosVersion = "0.4.1"
+  linuxVersion = "0.4.1"
   github = "https://github.com/Syncloom"
   email = "sven@syncloom.de"
 
