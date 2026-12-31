@@ -4,6 +4,16 @@ subtitle: "What changed in each release."
 group: "Reference"
 weight: 120
 ---
+## 0.5 (preview)
+
+Server, web app, Linux client and Mac app.
+
+- **Invitations:** the admin page writes a ready-to-send message with a link that fills in the invite code.
+- **Mac apps** you upload start again after a download: executable permissions and links are kept. In the web app a `.app` folder shows as one app and downloads as a zip. Apps uploaded earlier need uploading again.
+- **Documents** such as RTFD, Pages, Numbers, Keynote and Xcode projects travel as one item. The Linux client receives them as a zip file.
+- **Mac app:** "Remove Download" frees the space of a local copy.
+- The apps show their installed version.
+
 ## 0.4 (preview)
 
 Server, web app, Linux client and Mac app.
