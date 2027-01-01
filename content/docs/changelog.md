@@ -14,7 +14,7 @@ Server and web app.
 
 Server, web app, Linux client and Mac app.
 
-- **Large downloads in Safari and Firefox** are collected on disk instead of in memory and need about twice the file size in free space while saving (0.6.1). **In Safari, downloads over 2 GB can still fail**; Chrome or Edge on a computer work reliably.
+- **Large downloads in Safari and Firefox** are collected on disk instead of in memory and need about twice the file size in free space while saving (0.6.1).
 - **Download progress** in the web app, with cancel, and a live view of who is currently downloading your public links (0.6.1).
 - **Windows preview:** first downloads for x64 and ARM64, with files on demand in Explorer. Tested on ARM64 only (0.6.2).
 - **Faster downloads** in the web app, Finder, the Mac app and the Linux client, especially when the server is far away (0.6.2).

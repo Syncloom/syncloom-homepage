@@ -132,8 +132,6 @@ Build the app from `syncloom-android` with Android Studio or `./gradlew assemble
 {{< /tab >}}
 {{< tab name="Browser" >}}
 Nothing to install. Open your server's address in any current browser. Files are decrypted locally with WebAssembly, and hardware security keys are supported.
-
-**Large files:** in Safari, downloads over 2 GB can fail at the very end. Use Chrome or Edge on a computer for those; they write straight to disk.
 {{< /tab >}}
 {{< /tabs >}}
 
