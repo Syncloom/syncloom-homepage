@@ -24,4 +24,6 @@ The link looks like `https://sync.example.com/s/Xk3…#k=Abc…`. Everything aft
 
 {{< callout type="warning" >}}
 Anyone who obtains the full URL (and the password, if set) can download the content until the link is deleted or expires. Treat it like a password.
+
+**Large files:** in Safari, downloads over 2 GB can be unreliable. Ask the recipient to use Chrome or Edge on a computer.
 {{< /callout >}}
