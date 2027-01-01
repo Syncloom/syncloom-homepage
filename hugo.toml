@@ -11,6 +11,7 @@ disableKinds = ["taxonomy", "term"]
   version = "0.6"
   macosVersion = "0.6.2"
   linuxVersion = "0.6.2"
+  windowsVersion = "0.6.2"
   github = "https://github.com/Syncloom"
   email = "sven@syncloom.de"
 

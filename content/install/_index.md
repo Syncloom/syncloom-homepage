@@ -75,7 +75,7 @@ Syncloom speaks OpenID Connect. Register `https://your-domain/api/v1/auth/oidc/c
 
 ## 2. Install the apps
 
-The Mac app and the Linux client have downloads on GitHub. The other apps are built from source for now. Every app signs in with your username, password and a second factor, then unlocks your vault locally.
+The Mac app, the Linux client and a preview of the Windows app have downloads on GitHub. The other apps are built from source for now. Every app signs in with your username, password and a second factor, then unlocks your vault locally.
 
 {{< tabs >}}
 {{< tab name="macOS" >}}
@@ -119,7 +119,13 @@ syncloom daemon          # keeps ~/Syncloom in sync
 ```
 {{< /tab >}}
 {{< tab name="Windows" >}}
-The Windows client (C# and WinUI 3) is in the repository `syncloom-windows`. It has been built and run on Windows 11 on ARM64; the x64 build has not been tried. There is no download yet, so build it from source with Rust, the .NET SDK and Visual Studio with the C++ tools (on ARM64 also clang); the README of the repository has the steps. Files are synced into a folder that Explorer knows as a sync root, but they are not yet on-demand placeholders.
+<div class="dl-row">{{< download "windows-x64" >}}{{< download "windows-arm64" >}}</div>
+
+The Windows app is an early **preview**. It has been used on Windows 11 on ARM64. **The x64 build has not been tried**, so treat it with extra care and start with files you have copies of.
+
+Unzip into a folder of its own and run `Syncloom.exe`; there is no installer and it does not update itself. The app is not code-signed, so Windows SmartScreen warns on first start: choose **More info**, then **Run anyway**. Your files appear in a Syncloom folder in Explorer and download when you open them. Each file has a `.sha256` next to it on the [release page](https://github.com/Syncloom/syncloom-windows/releases).
+
+To build it yourself, see the README of `syncloom-windows`.
 {{< /tab >}}
 {{< tab name="Android" >}}
 Build the app from `syncloom-android` with Android Studio or `./gradlew assembleDebug`. It registers as a document provider, so your files appear in the system file picker. It has not been tested on a real device yet.
