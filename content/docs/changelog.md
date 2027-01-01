@@ -10,6 +10,7 @@ Server, web app, Linux client and Mac app.
 
 - **Large downloads in Safari and Firefox** are saved reliably. They need about twice the file size in free disk space while saving (0.6.1).
 - **Download progress** in the web app, with cancel, and a live view of who is currently downloading your public links (0.6.1).
+- **Faster downloads** in the web app, Finder, the Mac app and the Linux client, especially when the server is far away (0.6.2).
 - **Shared with me in Finder:** a purple-tagged folder lists what others shared with you, in one folder per person. Read-only shares stay read-only. The person folders need server 0.6.
 - An item moved out of a shared folder now disappears for the people it was shared with.
 - A newly shared folder can be opened without restarting the app.

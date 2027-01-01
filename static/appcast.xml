@@ -3,6 +3,16 @@
     <channel>
         <title>Syncloom</title>
         <item>
+            <title>0.6.2</title>
+            <pubDate>Fri, 01 Jan 2027 12:03:13 +0200</pubDate>
+            <link>https://syncloom.de/</link>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>0.6.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/Syncloom/syncloom-macos/releases/download/v0.6.2/Syncloom-0.6.2-macos-arm64.dmg" length="18157566" type="application/octet-stream" sparkle:edSignature="zRTZFa94i9Oh5IjjcIt5fDaCSOMD+Tzbotfwp0ytNFDXtcQgYKc94/ZzpmSqfaZMy+Y0ZG7HVMnRIKRyBscgDQ=="/>
+        </item>
+        <item>
             <title>0.6.0</title>
             <pubDate>Thu, 31 Dec 2026 23:48:19 +0200</pubDate>
             <link>https://syncloom.de/</link>
@@ -21,16 +31,6 @@
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/Syncloom/syncloom-macos/releases/download/v0.5.0/Syncloom-0.5.0-macos-arm64.dmg" length="18101374" type="application/octet-stream" sparkle:edSignature="XwyUuBE9e4JovyGEHDF2yVmDeJW1ZTsrAXC09BnFmHi4u2HZW1Lbt+FLMGarIiW1+41DWqgLw8dlNNP8ISlQCA=="/>
-        </item>
-        <item>
-            <title>0.4.2</title>
-            <pubDate>Thu, 31 Dec 2026 20:41:08 +0200</pubDate>
-            <link>https://syncloom.de/</link>
-            <sparkle:version>6</sparkle:version>
-            <sparkle:shortVersionString>0.4.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/Syncloom/syncloom-macos/releases/download/v0.4.2/Syncloom-0.4.2-macos-arm64.dmg" length="17601921" type="application/octet-stream" sparkle:edSignature="XYi6klwGSaSj5BVBKEAXi+ZvBRYunO9fTnlzNbzMmxAR51qcNr1vdR9Zu0s/olg4hSea/hC/Xxo7q6khBYGmDQ=="/>
         </item>
     </channel>
 </rss>
