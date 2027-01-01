@@ -4,6 +4,12 @@ subtitle: "What changed in each release."
 group: "Reference"
 weight: 120
 ---
+## 0.7 (preview)
+
+Server and web app.
+
+- **Large downloads in Safari** are now streamed into Safari's own download list instead of being built inside the page (0.7.0).
+
 ## 0.6 (preview)
 
 Server, web app, Linux client and Mac app.
