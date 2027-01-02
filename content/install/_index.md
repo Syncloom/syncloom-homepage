@@ -83,7 +83,13 @@ The Mac app, the Linux client and a preview of the Windows app have downloads on
 
 Open the disk image and drag Syncloom to Applications. The app is signed with a Developer ID and notarized by Apple, runs on Apple silicon with macOS 14 or later, and has not been tested on Intel Macs. Files appear in the Finder sidebar and download on demand. From 0.3.0 on, the app updates itself: it checks once a day, and "Check for Updates…" in the menu bar menu does it on request.
 
-The [command-line client](/docs/cli/) is a separate download, not part of the app. It is signed and notarized too, and runs on Apple silicon:
+The [command-line client](/docs/cli/) is a separate download, not part of the app. It is signed and notarized too, and runs on Apple silicon. Install it with [Homebrew](https://brew.sh/), and update it with `brew upgrade`:
+
+```bash
+brew install syncloom/tap/syncloom
+```
+
+Or without Homebrew:
 
 ```bash
 curl -LO https://github.com/Syncloom/syncloom-macos/releases/download/v0.6.2/syncloom-cli-0.6.2-macos-arm64.tar.gz

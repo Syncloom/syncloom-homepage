@@ -4,7 +4,7 @@ subtitle: "Sync, share and script from a terminal or a headless server."
 group: "Reference"
 weight: 100
 ---
-The `syncloom` command works on Linux and macOS (Apple silicon downloads; Intel Macs are untested). Get it from the [install page](/install/#2-install-the-apps): the Linux tarball contains it, on a Mac it is a separate download. To build it from source you need Rust:
+The `syncloom` command works on Linux and macOS (Apple silicon downloads; Intel Macs are untested). Get it from the [install page](/install/#2-install-the-apps): the Linux tarball contains it, on a Mac run `brew install syncloom/tap/syncloom`. To build it from source you need Rust:
 
 ```bash
 git clone https://github.com/Syncloom/syncloom-core.git
