@@ -4,6 +4,16 @@ subtitle: "What changed in each release."
 group: "Reference"
 weight: 120
 ---
+## 0.8 (preview)
+
+Server, web app, command-line client, Linux, Mac and Windows.
+
+- **Security keys and passkeys** for the command-line client and the Windows app: confirm in your browser. Needs server 0.8.
+- **Live updates recover** after sleep or a network change, instead of stopping until the app was restarted.
+- **Command-line client:** now has its own repository and downloads, including Homebrew on the Mac (`brew install syncloom/tap/syncloom`). `syncloom daemon` uploads local changes within seconds.
+- **Mac:** a Show in Finder button in the app window, which now opens the Syncloom folder.
+- **Windows:** sign-in works on PCs without the Visual C++ runtime, the file list updates by itself, Explorer no longer keeps showing the syncing arrows, and there is a sync log.
+
 ## 0.7 (preview)
 
 Server and web app.

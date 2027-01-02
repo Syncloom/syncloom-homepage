@@ -5,7 +5,7 @@
 {{- $d := dict "mac" (dict "href" $mac "icon" "apple" "label" "Download Syncloom for Mac" "sub" (printf "Disk image (.dmg) · version %s · Apple silicon, macOS 14+" $p.macosVersion))
   "linux-x86_64" (dict "href" (print $lx "x86_64.tar.gz") "icon" "linux" "label" "Download for Linux (x86_64)" "sub" (printf "Tarball (.tar.gz) · version %s · most PCs" $p.linuxVersion))
   "linux-aarch64" (dict "href" (print $lx "aarch64.tar.gz") "icon" "linux" "label" "Download for Linux (ARM)" "sub" (printf "Tarball (.tar.gz) · version %s · aarch64" $p.linuxVersion))
-  "windows-x64" (dict "href" (print $win "x64.zip") "icon" "windows" "label" "Download for Windows (x64)" "sub" (printf "Preview (.zip) · version %s · Intel and AMD PCs, untested" $p.windowsVersion))
+  "windows-x64" (dict "href" (print $win "x64.zip") "icon" "windows" "label" "Download for Windows (x64)" "sub" (printf "Preview (.zip) · version %s · Intel and AMD PCs" $p.windowsVersion))
   "windows-arm64" (dict "href" (print $win "arm64.zip") "icon" "windows" "label" "Download for Windows (ARM)" "sub" (printf "Preview (.zip) · version %s · ARM64" $p.windowsVersion)) -}}
 {{- $e := index $d (.Get 0) -}}
 <a class="btn primary big dlbtn" href="{{ $e.href }}"><span class="dl-ico">{{ partial "icon.html" (dict "name" $e.icon "size" 26) }}</span><span class="dl-txt"><b>{{ $e.label }}</b><small>{{ $e.sub }}</small></span><span class="dl-arrow" aria-hidden="true">↓</span></a>

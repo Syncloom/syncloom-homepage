@@ -92,10 +92,10 @@ brew install syncloom/tap/syncloom
 Or without Homebrew:
 
 ```bash
-curl -LO https://github.com/Syncloom/syncloom-macos/releases/download/v0.6.2/syncloom-cli-0.6.2-macos-arm64.tar.gz
-tar xzf syncloom-cli-0.6.2-macos-arm64.tar.gz
+curl -LO https://github.com/Syncloom/syncloom-cli/releases/download/v0.8.0/syncloom-cli-0.8.0-macos-arm64.tar.gz
+tar xzf syncloom-cli-0.8.0-macos-arm64.tar.gz
 sudo mkdir -p /usr/local/bin
-sudo install syncloom-cli-0.6.2-macos-arm64/syncloom /usr/local/bin/
+sudo install syncloom-cli-0.8.0-macos-arm64/syncloom /usr/local/bin/
 ```
 
 To build the app yourself, use Xcode and XcodeGen:
@@ -115,17 +115,17 @@ Build the app with Xcode from `syncloom-ios` (same steps as for macOS). Your enc
 The Linux client is a GTK4 app (`syncloom-gtk`) and a command-line client for servers (`syncloom`). Download the tarball for your CPU from the [latest release](https://github.com/Syncloom/syncloom-linux/releases/latest), `x86_64` for most PCs or `aarch64` for ARM. It needs GTK 4.12 and libadwaita 1.5 or newer (Ubuntu 24.04, Fedora 40, Debian 13 and later). Each file has a `.sha256` next to it. There are no distribution packages yet.
 
 ```bash
-curl -LO https://github.com/Syncloom/syncloom-linux/releases/download/v0.6.2/syncloom-linux-0.6.2-x86_64.tar.gz
-tar xzf syncloom-linux-0.6.2-x86_64.tar.gz
-sudo install syncloom-linux-0.6.2-x86_64/bin/* /usr/local/bin/
+curl -LO https://github.com/Syncloom/syncloom-linux/releases/download/v0.8.0/syncloom-linux-0.8.0-x86_64.tar.gz
+tar xzf syncloom-linux-0.8.0-x86_64.tar.gz
+sudo install syncloom-linux-0.8.0-x86_64/bin/* /usr/local/bin/
 ```
 
 Or build the command-line client from source:
 
 ```bash
 git clone https://github.com/Syncloom/syncloom-core.git
-git clone https://github.com/Syncloom/syncloom-linux.git
-cargo install --path syncloom-linux --bin syncloom
+git clone https://github.com/Syncloom/syncloom-cli.git
+cargo install --path syncloom-cli
 ```
 
 Then sign in and start syncing:
@@ -138,7 +138,7 @@ syncloom daemon          # keeps ~/Syncloom in sync
 {{< tab name="Windows" >}}
 <div class="dl-row">{{< download "windows-x64" >}}{{< download "windows-arm64" >}}</div>
 
-The Windows app is an early **preview**. It has been used on Windows 11 on ARM64. **The x64 build has not been tried**, so treat it with extra care and start with files you have copies of.
+The Windows app is an early **preview**. It has been used on Windows 11 on ARM64 and Windows 10 on x64. Start with files you have copies of. Security keys and passkeys work through your browser.
 
 Unzip into a folder of its own and run `Syncloom.exe`; there is no installer and it does not update itself. The app is not code-signed, so Windows SmartScreen warns on first start: choose **More info**, then **Run anyway**. Your files appear in a Syncloom folder in Explorer and download when you open them. Each file has a `.sha256` next to it on the [release page](https://github.com/Syncloom/syncloom-windows/releases).
 

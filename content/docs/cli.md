@@ -8,8 +8,8 @@ The `syncloom` command works on Linux and macOS (Apple silicon downloads; Intel 
 
 ```bash
 git clone https://github.com/Syncloom/syncloom-core.git
-git clone https://github.com/Syncloom/syncloom-linux.git
-cargo install --path syncloom-linux --bin syncloom
+git clone https://github.com/Syncloom/syncloom-cli.git
+cargo install --path syncloom-cli
 ```
 
 It stores your unlocked vault keys in the system keychain (Secret Service on Linux). If none is available, as on a headless server, it uses a file readable only by you.
@@ -44,5 +44,5 @@ syncloom status
 | `SYNCLOOM_NO_KEYRING` | Always use the 0600 file instead of the system keychain |
 
 {{< callout type="note" >}}
-The command-line client supports authenticator apps and recovery codes. Hardware security keys are available in the web and native apps.
+**Security keys and passkeys:** if your account has one, press Enter at the code prompt and confirm in the browser (server 0.8 or newer). This needs a browser on the same computer; on a headless server use an authenticator app or a recovery code.
 {{< /callout >}}

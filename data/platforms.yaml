@@ -6,7 +6,7 @@
   note: "Appears right in the Files app"
 - name: "Linux"
   icon: "linux"
-  note: "GTK app, tray and a CLI daemon"
+  note: "GTK app and a command-line sync daemon"
 - name: "Windows"
   icon: "windows"
   note: "Files on demand in Explorer (preview)"
