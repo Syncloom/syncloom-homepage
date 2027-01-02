@@ -83,7 +83,16 @@ The Mac app, the Linux client and a preview of the Windows app have downloads on
 
 Open the disk image and drag Syncloom to Applications. The app is signed with a Developer ID and notarized by Apple, runs on Apple silicon with macOS 14 or later, and has not been tested on Intel Macs. Files appear in the Finder sidebar and download on demand. From 0.3.0 on, the app updates itself: it checks once a day, and "Check for Updates…" in the menu bar menu does it on request.
 
-To build it yourself, use Xcode and XcodeGen:
+The [command-line client](/docs/cli/) is a separate download, not part of the app. It is signed and notarized too, and runs on Apple silicon:
+
+```bash
+curl -LO https://github.com/Syncloom/syncloom-macos/releases/download/v0.6.2/syncloom-cli-0.6.2-macos-arm64.tar.gz
+tar xzf syncloom-cli-0.6.2-macos-arm64.tar.gz
+sudo mkdir -p /usr/local/bin
+sudo install syncloom-cli-0.6.2-macos-arm64/syncloom /usr/local/bin/
+```
+
+To build the app yourself, use Xcode and XcodeGen:
 
 ```bash
 git clone https://github.com/Syncloom/syncloom-apple.git
@@ -108,7 +117,9 @@ sudo install syncloom-linux-0.6.2-x86_64/bin/* /usr/local/bin/
 Or build the command-line client from source:
 
 ```bash
-cargo install --git https://github.com/Syncloom/syncloom-linux syncloom
+git clone https://github.com/Syncloom/syncloom-core.git
+git clone https://github.com/Syncloom/syncloom-linux.git
+cargo install --path syncloom-linux --bin syncloom
 ```
 
 Then sign in and start syncing:

@@ -30,7 +30,7 @@
   text: "Use your OpenID Connect provider for sign-in. Your files still get their own vault passphrase, so your identity provider never holds the keys."
 - icon: terminal
   title: "A real command line"
-  text: "Script it, run it on a headless server, or keep a folder in sync from cron. The CLI does everything the apps do, from sharing to key/value."
+  text: "Script it, run it on a headless server, or keep a folder in sync from cron. The CLI covers sync, sharing, public links, two-factor and key/value."
 - icon: users
   title: "Built for small teams"
   text: "Invite people by code, set quotas, reset a lost second factor and tune retention from a clean admin page. No tickets, no surprises."
